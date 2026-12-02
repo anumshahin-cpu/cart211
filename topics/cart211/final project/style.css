@@ -326,25 +326,82 @@ iframe {
 
 /* Mobile rules for screens under 768px */
 @media (max-width: 768px) {
+
+
     body {
         margin: 0;
-        padding: 12px;
+        padding: 20px 16px;
         font-size: 16px;
+        border-width: 8px;
     }
 
-    .container,
-    .wrapper,
-    main,
-    header,
-    nav,
-    footer {
-        width: 100% !important;
-        max-width: 100% !important;
-        flex-direction: column;
+
+    #wrapper {
+        width: 100%;
+        min-height: auto;
+    }
+
+    nav {
+        text-align: center;
     }
 
     nav a {
-        display: block;
-        padding: 8px 0;
+        display: inline-block;
+        padding: 8px 12px;
+    }
+
+
+    section {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .sidebar,
+    article,
+    .pict {
+        width: 100%;
+        position: static;
+
+    }
+
+
+    body.swiffer-page .sidebar {
+        margin-left: 0;
+    }
+
+    body.swiffer-page::before {
+        font-size: 13px;
+        width: 92%;
+        text-align: center;
+        padding: 4px 8px;
+        top: 10px;
+    }
+
+    body.swiffer-page header h1 {
+        font-size: 1.5rem;
+    }
+
+    .im1,
+    .im2,
+    .im3,
+    .im4,
+    .im5 {
+        position: relative;
+        margin-top: 16px;
+    }
+
+    .choice-row {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .choice-row figure {
+        width: 45%;
+        min-width: 140px;
+    }
+
+
+    body.ending-soon {
+        font-size: 20px;
     }
 }
