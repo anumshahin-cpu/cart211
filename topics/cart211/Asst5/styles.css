@@ -1,12 +1,13 @@
 body {
-    font-family: 'Roboto', 'Inter', sans-serif;
-    font-weight: 900;
+    font-family: Georgia, 'Times New Roman', Times, serif font-weight 900;
     /* Use the default size as the reference size */
     font-size: 1em;
     /* Remove the inner spacing around the page */
     padding: 0;
     /* Remove the browser's default outer page margins */
     margin: 0;
+    border: 15px solid white;
+    background: rgb(128, 163, 192);
 
 }
 
@@ -21,6 +22,7 @@ body {
     cursor: pointer;
 
 }
+
 
 /* make images fill available width */
 .pict img {
@@ -39,7 +41,7 @@ body {
     left: 10px;
     /* use black bg with 70% opacity */
     background-color: rgba(0, 0, 0, 0.7);
-    color: white;
+    color: rgb(134, 53, 53);
     padding: 8px;
     border-radius: 4px;
     /*  haha omori reference. keep the text on one line */
@@ -68,7 +70,7 @@ body {
 
 .menu1 {
     display: flex;
-    background: white;
+    background: rgb(237, 220, 156);
     justify-content: space-around;
     align-items: center;
 
@@ -91,7 +93,7 @@ body {
     background: none;
     border: none;
     font-size: 2em;
-    color: pink;
+    color: rgb(255, 255, 255);
     /* 2em means itll be twice the size of the baseline font */
 }
 
@@ -115,10 +117,10 @@ body {
 }
 
 h1 {
-    text-align: left;
-    font-size: 4em;
+    text-align: right;
+    font-size: 5em;
     margin-bottom: 1em;
-
+    color: white;
 }
 
 h2 {
@@ -139,6 +141,7 @@ h2 {
     font-size: 2em;
     margin-bottom: 1em;
     text-align: justify;
+    color: white;
 }
 
 h3 {
@@ -165,12 +168,12 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: palevioletred;
+    color: rgb(154, 180, 190);
     font-weight: bold;
 }
 
 nav a:hover {
-    color: pink;
+    color: rgb(117, 64, 134);
 }
 
 .menu1 {
@@ -179,7 +182,7 @@ nav a:hover {
 
 .menu1_active {
     text-align: right;
-    color: plum;
+    color: rgb(74, 102, 144);
 }
 
 section {
@@ -206,6 +209,7 @@ footer {
     font-weight: lighter;
     text-align: right;
     font-style: italic;
+    color: white;
 }
 
 footer a {
@@ -390,6 +394,7 @@ footer a {
 
 /* SOCIAL MEDIA CONTAINER */
 .social-icons {
+    top: auto;
     display: flex;
     /* arrange these icons in a row */
     justify-content: center;
@@ -400,6 +405,7 @@ footer a {
 }
 
 .social {
+    top: auto;
     width: 30px;
     height: 30px;
     display: flex;
@@ -489,7 +495,7 @@ footer a {
     .menu1 a,
     .menu1 a:hover {
         text-decoration: none;
-        color: pink;
+        color: rgb(47, 86, 129);
         background-color: transparent;
     }
 
@@ -521,7 +527,7 @@ footer a {
         top: 20px;
         right: 20px;
         font-size: 2em;
-        color: lavender;
+        color: rgb(92, 127, 164);
     }
 
     .hamburger-menu {
@@ -539,7 +545,7 @@ footer a {
         position: fixed;
         top: 0;
         left: 0;
-        background-color: aliceblue;
+        background-color: rgb(134, 155, 174);
         z-index: 1000;
         padding-top: 50px;
     }
@@ -600,6 +606,7 @@ footer a {
     footer {
         margin-top: 40px;
         font-size: 12px;
+        color: white;
 
     }
 
