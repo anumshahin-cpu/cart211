@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Always Knew It Would End Up This Way :)</title>
+
+    <meta name="description" content="Explore the site where it claims to know you better.">
+
+    <meta property="og:title" content="placeholder">
+    <meta property="og:description" content="placeholder">
+
+
+    <meta name="author" content="Anum Shahin">
+    <meta name="copyright" content="Anum Shahin">
+    <meta name="copyright" content="©Anum Shahin, student project, 2026, CART211">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<nav>
+    <a href="index.html"> Let's try again?</a>
+</nav>
+
+<body>
+    <div>
+        <dialog id="box1" style="top: 20px; left: 20px; margin: 0;">
+            <p>I know what you like.</p>
+            <button onclick="this.parentElement.close()">Close</button>
+        </dialog>
+
+        <dialog id="box2" style="top: 120px; left: 60px; margin: 0;">
+            <p>I'm the only one who knows you well enough.</p>
+            <button onclick="this.parentElement.close()">Close</button>
+        </dialog>
+
+        <dialog id="box3" style="top: 180px; right: 130px; margin: 90;">
+            <p>You don't need to think about anything, I'll do it all for you.</p>
+            <button onclick="this.parentElement.close()">Close</button>
+        </dialog>
+
+        <dialog id="box4" style="bottom: 100px; right: 200px; margin: 400;">
+            <p>Trust your gut, trust in me.</p>
+            <button onclick="this.parentElement.close()">Close</button>
+        </dialog>
+
+        <dialog id="box5" style="bottom: 50px; right: 200px; margin: 300;">
+            <p>You need to trust me.</p>
+            <button onclick="this.parentElement.close()">Close</button>
+        </dialog>
+
+        <section class="button">
+            <button onclick="openBox()">You know what to do, right?</button>
+        </section>
+
+        <script>
+            function openBox() {
+                document.getElementById('box1').show();
+                document.getElementById('box2').show();
+                document.getElementById('box3').show();
+                document.getElementById('box4').show();
+                document.getElementById('box5').show();
+            }
+        </script>
+    </div>
+</body>

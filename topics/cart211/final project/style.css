@@ -1,0 +1,222 @@
+body {
+    font-family: 'Playfair Display', serif;
+    font-weight: 0;
+    font-size: 1em;
+    padding: 60px 100px 20px 100px;
+    margin: 0;
+    color: rgb(72, 75, 115);
+    border: 15px solid rgb(190, 170, 170);
+    box-sizing: border-box;
+    background: rgb(255, 255, 255);
+    min-height: 100vh;
+}
+
+nav {
+    max-width: 960px;
+    margin: 0 auto 20px auto;
+    text-align: right;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: pink;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 13--px;
+    width: 95%;
+    margin: 0 auto;
+    min-height: calc(100vh - 150px);
+}
+
+.sidebar {
+    width: 24%;
+    position: sticky;
+    top: 30px;
+
+}
+
+.ad-img-btn {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.ad-img-btn:hover .im {
+    transform: scale(1.02);
+    transition: transform 0.25s ease;
+}
+
+.swiffer-logo {
+    max-width: 140px;
+    height: auto;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.swiffer-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+article {
+    margin: 0;
+    width: 52%;
+    flex: 1;
+}
+
+header h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+header h3 {
+    margin-top: 0;
+    margin-bottom: 28px;
+    font-weight: lighter;
+}
+
+section {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+footer {
+    margin-top: auto;
+    padding-top: 40px;
+    font-size: 11px;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+.button-wrapper {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pict {
+    width: 24%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: sticky;
+    top: 30px;
+}
+
+.im1,
+.im2,
+.im3,
+.im4,
+.im5 {
+    margin: 0;
+
+}
+
+.im {
+    width: 100%;
+    height: auto;
+    display: block;
+
+}
+
+.im1::before,
+.im2::before,
+.im3::before,
+.im4::before,
+.im5::before {
+    content: "ADVERTISEMENT";
+    position: absolute;
+    top: -10px;
+    left: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    color: #999;
+
+}
+
+.im1::after,
+.im2::after,
+.im3::after,
+.im4::after,
+.im5::after {
+    content: "x";
+    position: absolute;
+    top: -16px;
+    right: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 1;
+    color: #888;
+    background: #ece8e8;
+    padding: 2px 5px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+body.swiffer-page {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #e8f8ee 0%, #ffffff 35%, #f2fbf5 100%);
+    /* haha a24 */
+    color: #163a24;
+    border: none;
+    border-top: 50px solid #04562c;
+    /* padding: 60px 30px 20px 30px; */
+}
+
+
+body.swiffer-page header h1 {
+    color: #00843d;
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    text-align: center;
+
+}
+
+.swiffer-logo {
+    max-width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 16px auto;
+}
+
+body.swiffer-page .sidebar {
+    margin-left: -40px;
+}
+
+body.swiffer-page {
+    position: relative;
+}
+
+body.swiffer-page::before {
+    content: "BUY A SWIFFER WET JET NOW!!!";
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #00a651;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.10em;
+    line-height: 20px;
+    padding: 0 12px;
+    z-index: 1000;
+}
