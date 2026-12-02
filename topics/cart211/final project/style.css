@@ -15,7 +15,6 @@ nav {
     max-width: 960px;
     margin: 0 auto 20px auto;
     text-align: right;
-
 }
 
 nav a {
@@ -38,7 +37,6 @@ nav a {
     width: 24%;
     position: sticky;
     top: 30px;
-
 }
 
 .ad-img-btn {
@@ -60,7 +58,7 @@ nav a {
     max-width: 140px;
     height: auto;
     display: block;
-    margin-bottom: 16px;
+    margin: 0 auto 16px auto;
 }
 
 .swiffer-banner {
@@ -121,15 +119,14 @@ footer {
 .im3,
 .im4,
 .im5 {
+    position: relative;
     margin: 0;
-
 }
 
 .im {
     width: 100%;
     height: auto;
     display: block;
-
 }
 
 .im1::before,
@@ -146,7 +143,6 @@ footer {
     font-weight: bold;
     letter-spacing: 0.08em;
     color: #999;
-
 }
 
 .im1::after,
@@ -169,15 +165,13 @@ footer {
 }
 
 body.swiffer-page {
+    position: relative;
     font-family: Arial, Helvetica, sans-serif;
     background: linear-gradient(180deg, #e8f8ee 0%, #ffffff 35%, #f2fbf5 100%);
-    /* haha a24 */
     color: #163a24;
     border: none;
     border-top: 50px solid #04562c;
-    /* padding: 60px 30px 20px 30px; */
 }
-
 
 body.swiffer-page header h1 {
     color: #00843d;
@@ -186,22 +180,10 @@ body.swiffer-page header h1 {
     letter-spacing: -0.02em;
     line-height: 1.15;
     text-align: center;
-
-}
-
-.swiffer-logo {
-    max-width: 140px;
-    height: auto;
-    display: block;
-    margin: 0 auto 16px auto;
 }
 
 body.swiffer-page .sidebar {
     margin-left: -40px;
-}
-
-body.swiffer-page {
-    position: relative;
 }
 
 body.swiffer-page::before {
@@ -278,7 +260,6 @@ body.yuji-list {
     background: #ffffff;
     border: none;
     border-top: solid #e29fa9;
-
 }
 
 .choice-row {
@@ -292,15 +273,12 @@ body.yuji-list {
 .choice-row figure {
     margin: 0;
     width: 180px;
-
 }
 
 body.wrong-choice {
     border: none;
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
-
-
 }
 
 body.ending-soon {
@@ -311,7 +289,6 @@ body.ending-soon {
 body.finale-page {
     border: none;
 }
-
 
 * {
     box-sizing: border-box;
@@ -324,17 +301,13 @@ iframe {
     height: auto;
 }
 
-/* Mobile rules for screens under 768px */
 @media (max-width: 768px) {
-
-
     body {
         margin: 0;
-        padding: 20px 16px;
+        padding: 24px 16px;
         font-size: 16px;
         border-width: 8px;
     }
-
 
     #wrapper {
         width: 100%;
@@ -350,7 +323,6 @@ iframe {
         padding: 8px 12px;
     }
 
-
     section {
         flex-direction: column;
         gap: 32px;
@@ -361,9 +333,15 @@ iframe {
     .pict {
         width: 100%;
         position: static;
-
     }
 
+    .im1,
+    .im2,
+    .im3,
+    .im4,
+    .im5 {
+        margin-top: 16px;
+    }
 
     body.swiffer-page .sidebar {
         margin-left: 0;
@@ -381,15 +359,6 @@ iframe {
         font-size: 1.5rem;
     }
 
-    .im1,
-    .im2,
-    .im3,
-    .im4,
-    .im5 {
-        position: relative;
-        margin-top: 16px;
-    }
-
     .choice-row {
         flex-wrap: wrap;
         gap: 16px;
@@ -399,7 +368,6 @@ iframe {
         width: 45%;
         min-width: 140px;
     }
-
 
     body.ending-soon {
         font-size: 20px;
