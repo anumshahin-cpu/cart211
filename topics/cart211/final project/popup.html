@@ -4,64 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>I Always Knew It Would End Up This Way :)</title>
+    <title>it was always going to end this way</title>
 
     <meta name="description" content="Explore the site where it claims to know you better.">
-
-    <meta property="og:title" content="placeholder">
+    <meta property="og:title" content="it was always going to end this way">
     <meta property="og:description" content="placeholder">
 
-
     <meta name="author" content="Anum Shahin">
-    <meta name="copyright" content="Anum Shahin">
     <meta name="copyright" content="©Anum Shahin, student project, 2026, CART211">
 
     <link rel="stylesheet" href="style.css">
-
 </head>
-<nav>
-    <a href="index.html"> Let's try again?</a>
-</nav>
 
-<body>
-    <div>
-        <dialog id="box1" style="top: 20px; left: 20px; margin: 0;">
+<body class="finale-page">
+    <nav>
+        <a href="index.html">one more time?</a>
+    </nav>
+
+    <div id="wrapper">
+        <section class="finale-center">
+            <button type="button" class="finale-btn" onclick="openBox()">You know what to do, right?</button>
+        </section>
+
+        <!-- Original 5 Build-Up Boxes -->
+        <dialog id="box1" style="top: 6%; left: 5%; margin: 0;">
             <p>I know what you like.</p>
             <button onclick="this.parentElement.close()">Close</button>
         </dialog>
 
-        <dialog id="box2" style="top: 120px; left: 60px; margin: 0;">
+        <dialog id="box2" style="top: 18%; left: 22%; margin: 0;">
             <p>I'm the only one who knows you well enough.</p>
             <button onclick="this.parentElement.close()">Close</button>
         </dialog>
 
-        <dialog id="box3" style="top: 180px; right: 130px; margin: 90;">
+        <dialog id="box3" style="top: 10%; right: 8%; margin: 0;">
             <p>You don't need to think about anything, I'll do it all for you.</p>
             <button onclick="this.parentElement.close()">Close</button>
         </dialog>
 
-        <dialog id="box4" style="bottom: 100px; right: 200px; margin: 400;">
+        <dialog id="box4" style="bottom: 24%; left: 10%; margin: 0;">
             <p>Trust your gut, trust in me.</p>
             <button onclick="this.parentElement.close()">Close</button>
         </dialog>
 
-        <dialog id="box5" style="bottom: 50px; right: 200px; margin: 300;">
+        <dialog id="box5" style="bottom: 18%; right: 16%; margin: 0;">
             <p>You need to trust me.</p>
             <button onclick="this.parentElement.close()">Close</button>
         </dialog>
-
-        <section class="button">
-            <button onclick="openBox()">You know what to do, right?</button>
-        </section>
-
-        <script>
-            function openBox() {
-                document.getElementById('box1').show();
-                document.getElementById('box2').show();
-                document.getElementById('box3').show();
-                document.getElementById('box4').show();
-                document.getElementById('box5').show();
-            }
-        </script>
     </div>
+
+    <script>
+        let hasTriggered = false;
+
+        function openBox() {
+            if (hasTriggered) return;
+            hasTriggered = true;
+
+            const wrapper = document.getElementById('wrapper');
+            const introBoxes = ['box1', 'box2', 'box3', 'box4', 'box5'];
+
+            // 1. Open the first 5 boxes steadily (every 350ms)
+            introBoxes.forEach((id, index) => {
+                setTimeout(() => {
+                    document.getElementById(id).show();
+                }, index * 350);
+            });
+
+            // 2. Flood the screen with 45 "TRUST ME." boxes right after!
+            const swarmStart = introBoxes.length * 350;
+            const totalSwarmBoxes = 45; // Change this to 80 or 100 if you want even more!
+
+            for (let i = 0; i < totalSwarmBoxes; i++) {
+                setTimeout(() => {
+                    const box = document.createElement('dialog');
+                    box.style.margin = '0';
+                    box.style.top = Math.floor(Math.random() * 85) + '%';
+                    box.style.left = Math.floor(Math.random() * 82) + '%';
+                    box.innerHTML = `
+                        <p><strong>TRUST ME.</strong></p>
+                        <button onclick="this.parentElement.close()">Close</button>
+                    `;
+                    wrapper.appendChild(box);
+                    box.show();
+                }, swarmStart + (i * 75)); // Rapid-fire every 75ms
+            }
+        }
+    </script>
 </body>
+
+</html>
