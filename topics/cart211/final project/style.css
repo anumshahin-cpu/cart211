@@ -311,3 +311,40 @@ body.ending-soon {
 body.finale-page {
     border: none;
 }
+
+
+* {
+    box-sizing: border-box;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mobile rules for screens under 768px */
+@media (max-width: 768px) {
+    body {
+        margin: 0;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .container,
+    .wrapper,
+    main,
+    header,
+    nav,
+    footer {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        padding: 8px 0;
+    }
+}
